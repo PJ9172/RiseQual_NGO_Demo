@@ -1,0 +1,54 @@
+body { font-family: 'Segoe UI', sans-serif; margin: 0; padding: 0; }
+        
+        /* The Secret Sauce: Blurring the Content */
+        .content-wrapper.blurred {
+            filter: blur(10px);
+            pointer-events: none; /* Prevents clicking links behind the blur */
+            user-select: none;    /* Prevents highlighting text */
+        }
+
+        .container { padding: 50px; max-width: 800px; margin: auto; }
+
+        /* The Mandatory Modal */
+        #gateModal {
+            display: none; /* Hidden by default */
+            position: fixed;
+            z-index: 999;
+            left: 0; top: 0;
+            width: 100%; height: 100%;
+            background-color: rgba(0,0,0,0.7);
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal-content {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            width: 90%;
+            max-width: 400px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        button {
+            background: #ff9800;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            cursor: pointer;
+            width: 100%;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+
+        .privacy-note { font-size: 12px; color: #666; margin-top: 15px; }
